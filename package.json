@@ -39,6 +39,8 @@
     "vite": "^6.4.6"
   },
   "overrides": {
-    "dompurify": "^3.5.0"
+    "dompurify": "^3.5.0",
+    "minimatch@^3": "^3.1.5",
+    "minimatch@^5": "^5.1.9"
   }
 }
